@@ -13,7 +13,9 @@ To trick Vagrant into using a different 2nd, 3rd, or 4th NAT adapter instead of 
   config.vm.provider "virtualbox" do |vb|
     vb.customize ["modifyvm", :id, "--nic2", "nat"]
     vb.customize ["modifyvm", :id, "--natpf2", "ssh,tcp,127.0.0.1,4567,,22"]
+    ...
   end
+...
 ```
 
 This will allow the vagrant ssh to work on port 4567 on adapter 2 while allowing the first adaptor to be bridged and serve as the default gateway.
