@@ -1,4 +1,4 @@
-This was a question originally posed by @ibthomsen on the Subutai Slack channel regarding our vagrant boxes:
+This was a question originally posed by https://github.com/lbthomsen on the Subutai Slack channel regarding our vagrant boxes:
 
 > vagrant ssh
 > sudo /snap/bin/subutai import management
