@@ -19,3 +19,5 @@ To trick Vagrant into using a different 2nd, 3rd, or 4th NAT adapter instead of 
 ```
 
 This will allow the vagrant ssh to work on port 4567 on adapter 2 while allowing the first adaptor to be bridged and serve as the default gateway.
+
+TODO: Document how we make this work during box build and then in the vagrant up provisioning step.
