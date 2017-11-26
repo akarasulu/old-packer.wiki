@@ -39,7 +39,7 @@ subutai
 ### Rules
 
 * All directory path component names are lowercase, and underscores are used as '_' term separators.
-* If the root of the hierarchy, the `subutai` directory, is missing then no configuration inferences are made using the directory structure. 
+* If the root of the hierarchy, the `subutai` directory, is missing then no configuration inferences are made using the directory structure. We fall back to preset defaults.
 * The second directory layer is the staging environment used which drives the snap used. If other, then a local snap needs to be specified. How do you specify the snap to use? TBD.
 * The third directory layer differentiates:
   * peers: a single bridged VM with management provisioned to be a peer
