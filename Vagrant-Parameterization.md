@@ -44,8 +44,8 @@ subutai
 * The third directory layer differentiates:
   * peers: a single bridged VM with management provisioned to be a peer
   * rhs: a single bridged VM with just the snap provisioned to be a RH
-  * nobridge: a multi-VM configuration on a private NAT'd network
-* The final and fourth layer separates the VMs by name or Multi-VM environments by their private networks
+  * nobridge: a single or multi-VM configuration on a private NAT'd network
+* The final and fourth layer separates the VMs by name or NAT'd environments by their private networks
 
 ### Variables
 
