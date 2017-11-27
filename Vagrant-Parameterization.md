@@ -23,10 +23,10 @@ I'm thinking of using directory structure to send cues to Vagrant on how to conf
 ```
 subutai
   ./dev
-  ./stage
+  ./[stage|master]
      ./peers[_${iface}]
         ./${name}
-     ./rhs[_${iface}]
+     ./rhosts[_${iface}]
         ./${name}
      ./nobridge
         ./${network}
@@ -34,7 +34,7 @@ subutai
   ./other
 ```
 
-**NOTE**: I used the stage environment to expand out folders, but the same structure exists in all environment directories.
+**NOTE**: I used the stage/master environment to expand out folders, but the same structure exists in all environment directories. Both these words are going to be treated as synonyms for the same environment just in case someone makes a mistake confusing them.
 
 ### Rules
 
@@ -43,7 +43,7 @@ subutai
 * The second directory layer is the staging environment used which drives the snap used. If other, then a local snap needs to be specified. How do you specify the snap to use? TBD.
 * The third directory layer differentiates:
   * peers: a single bridged VM with management provisioned to be a peer
-  * rhs: a single bridged VM with just the snap provisioned to be a RH
+  * rhosts: a single bridged VM with just the snap provisioned to be a RH
   * nobridge: a single or multi-VM configuration on a private NAT'd network
 * The final and fourth layer separates the VMs by name or NAT'd environments by their private networks
 
