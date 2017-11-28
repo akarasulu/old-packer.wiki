@@ -15,8 +15,8 @@ Techniques
 
 Vagrant has multiple levels of customization, **BUT**, we need to be careful to avoid sapping our energy and time with more code etc. We need simple approaches and I'm a big fan of zero configuration and smart defaults.
 
-Directory Layout
-----------------
+Directory Layout - ABANDONED
+----------------------------
 
 I'm thinking of using directory structure to send cues to Vagrant on how to configure machines. Vagrant needs each Vagrantfile in its own directory anyway, so if using one machine with multiple Vagrant launches it makes sense to organize them in a hierarchy and use the paths to insinuate configuration:
 
